@@ -190,3 +190,31 @@ ProcureFlow-AI/
 **Design Approach:** Pega GenAI Blueprint  
 **Primary Case Type:** Purchase Request  
 **Blueprint ID:** BP-2975140
+## Screenshots
+
+### Blueprint Overview
+![Blueprint Overview](01-Blueprint-Overview.png)
+
+### Application Context
+![Application Context](02-Application-Context.png)
+
+### Workflows
+![Workflows](03a-Workflows.png)
+![Workflows Continued](03b-Workflows-Continued.png)
+
+### Case Lifecycle
+![Case Lifecycle Part 1](04a-Case-Lifecycle-Part1.png)
+![Case Lifecycle Part 2](04b-Case-Lifecycle-Part2.png)
+![Alternate Stages](04c-Alternate-Stages.png)
+
+### Data and Integrations
+![Data and Integrations](05-Data-and-Integrations.png)
+
+### Personas and Channels
+![Personas and Channels](06-Personas-and-Channels.png)
+
+### Purchase Request Details
+![Purchase Request Details](07-Purchase-Request-Details.png)
+
+### Testing Evidence
+![Testing Evidence](08-Testing-Evidence.png)
